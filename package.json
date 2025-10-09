@@ -1,12 +1,12 @@
 {
-  "name": "@andrea-falco/lens-multi-pod-logs",
+  "name": "@psioz-org/lens-multi-pod-logs",
   "description": "Multi pod and container logs for Lens",
   "version": "1.0.0",
-  "author": "Andrea Falco",
-  "publisher": "Andrea Falco",
+  "author": "Zev Zakaryan",
+  "publisher": "Zev Zakaryan",
   "repository": {
     "type": "git",
-    "url": "https://github.com/andrea-falco/lens-multi-pod-logs.git",
+    "url": "https://github.com/psioz-org/lens-multi-pod-logs.git",
     "directory": "."
   },
   "main": "dist/main.js",
