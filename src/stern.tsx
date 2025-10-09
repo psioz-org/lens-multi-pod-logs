@@ -49,7 +49,7 @@ export class SternCmd {
     flags?: SternFlags,
     options?: SternOptions
   ): string {
-    let prefix = "stern";
+    let prefix = "teststern";
 
     if (options != null) {
       if (options.krew) {
@@ -190,6 +190,7 @@ export class SternCmd {
         cmdParts.push("--verbosity", `${flags.verbosity}`);
       }
     }
+    cmdParts.push("| Out-File -FilePath out.txt -Encoding UTF8; jv out.txt");
 
     return cmdParts.join(" ");
   }
